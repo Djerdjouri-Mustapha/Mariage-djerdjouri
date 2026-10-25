@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Mustapha & Hadil – Invitation au mariage</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Pinyon+Script&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#2b2b2b;--soft:#6f6a60;--gold:#a9863f;--line:#d8c9a3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:400;font-size:1.28rem;line-height:1.7;text-align:center;overflow-x:hidden}
+.frame{position:fixed;inset:.7rem;border:1px solid var(--gold);pointer-events:none;z-index:4}
+.frame::after{content:"";position:absolute;inset:.35rem;border:1px solid var(--line)}
+#intro{position:fixed;inset:0;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.4rem;width:100%;border:0;background:var(--bg);color:var(--gold);cursor:pointer;transition:opacity 1.3s ease;padding-top:env(safe-area-inset-top,0px)}
+#intro .n{font:400 clamp(3.4rem,18vw,5rem)/1.05 "Pinyon Script","Snell Roundhand",cursive;opacity:0;animation:show 2s ease .4s forwards}
+#intro .a{font:300 italic 1.5rem "Cormorant Garamond",Georgia,serif;color:var(--soft);opacity:0;animation:show 1.5s ease 1.4s forwards}
+#intro .t{font:italic 1.15rem "Cormorant Garamond",Georgia,serif;opacity:0;animation:show 1.5s ease 2.4s forwards}
+@keyframes show{to{opacity:1}}
+body.open #intro{opacity:0;pointer-events:none}
+main{max-width:30rem;margin:0 auto;padding:4.2rem 2.2rem 5rem}
+.rv{opacity:0;transform:translateY(10px);transition:opacity 1.3s ease calc(var(--i)*.5s + .6s),transform 1.3s ease calc(var(--i)*.5s + .6s)}
+body.open .rv{opacity:1;transform:none}
+.bis{font-family:Amiri,"Times New Roman",serif;color:var(--gold);font-size:1.5rem;margin:0 0 1.6rem}
+.ayah{font-family:Amiri,"Times New Roman",serif;font-size:1.55rem;line-height:2.15;margin:0 0 .5rem}
+.ref{font-family:Amiri,"Times New Roman",serif;color:var(--gold);font-size:1.1rem;margin:0 0 1.4rem}
+.fr{font-style:italic;font-weight:300;color:var(--soft);font-size:1.12rem;line-height:1.6;margin:0}
+.sep{display:block;width:7rem;height:auto;margin:2.4rem auto}
+p{margin:0 0 1.5rem}
+.names{font:400 clamp(3.6rem,19vw,5.2rem)/1.1 "Pinyon Script","Snell Roundhand",cursive;color:var(--gold);margin:1.6rem 0 .4rem}
+.names small{display:block;font:italic 300 1.6rem "Cormorant Garamond",Georgia,serif;color:var(--soft);margin:.2rem 0}
+.wk{font-weight:300;letter-spacing:.35em;text-indent:.35em;font-size:1.1rem;color:var(--soft);margin:0 0 .3rem}
+.day{font-weight:300;font-size:2.3rem;line-height:1.2;margin:0 0 .3rem}
+.where{font-style:italic;font-size:1.55rem;color:var(--gold);margin:0 0 .5rem}
+.end{font:400 2.1rem/1.3 "Pinyon Script","Snell Roundhand",cursive;color:var(--gold);margin:2rem 0 1.6rem}
+a.map{display:inline-block;padding:.75rem 2rem;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-style:italic;font-size:1.15rem}
+a.map:hover,a.map:focus-visible{background:var(--gold);color:#fff;outline:none}
+@media (prefers-reduced-motion:reduce){#intro .n,#intro .a,#intro .t{animation-duration:.01s;animation-delay:0s}.rv{transition-duration:.01s;transition-delay:0s}}
+</style>
+</head>
+<body>
+<div class="frame" aria-hidden="true"></div>
+<button id="intro" aria-label="Ouvrir l’invitation">
+<span class="n">Mustapha<br>&amp; Hadil</span>
+<span class="a">vous invitent à leur mariage</span>
+<span class="t">Touchez pour ouvrir</span>
+</button>
+<main>
+<p class="bis rv" style="--i:0" lang="ar" dir="rtl">بسم الله الرحمن الرحيم</p>
+<p class="ayah rv" style="--i:1" lang="ar" dir="rtl">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنْفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ</p>
+<p class="ref rv" style="--i:2" lang="ar" dir="rtl">سورة الروم – الآية ٢١</p>
+<svg class="sep rv" style="--i:4" viewBox="0 0 120 12" fill="none" stroke="#a9863f" stroke-width="1" aria-hidden="true"><path d="M0 6h50M70 6h50"/><path d="M60 1l5 5-5 5-5-5z"/></svg>
+<p class="rv" style="--i:5">C’est avec une immense joie et beaucoup d’émotion que la famille Djerdjouri, Abdelouahab et Nacira, a le bonheur de vous inviter à partager un moment précieux de sa vie : le mariage de leur fils bien-aimé</p>
+<p class="names rv" style="--i:6">Mustapha<small>et</small>Hadil</p>
+<svg class="sep rv" style="--i:7" viewBox="0 0 120 12" fill="none" stroke="#a9863f" stroke-width="1" aria-hidden="true"><path d="M0 6h50M70 6h50"/><path d="M60 1l5 5-5 5-5-5z"/></svg>
+<p class="wk rv" style="--i:8">Mardi</p>
+<p class="day rv" style="--i:8">29 décembre 2026</p>
+<p class="where rv" style="--i:9">Salle de diner Le Chic d'orient</p>
+<svg class="sep rv" style="--i:10" viewBox="0 0 120 12" fill="none" stroke="#a9863f" stroke-width="1" aria-hidden="true"><path d="M0 6h50M70 6h50"/><path d="M60 1l5 5-5 5-5-5z"/></svg>
+<p class="rv" style="--i:11">Entourés de nos familles et de nos proches, nous souhaitons célébrer cette belle union dans la joie, l’amour et le partage. Votre présence à nos côtés rendra cette journée encore plus belle et restera gravée dans nos cœurs comme un merveilleux souvenir.</p>
+<p class="rv" style="--i:12">C’est avec le cœur grand ouvert que nous vous attendons pour célébrer ensemble ce jour si spécial et partager un bonheur qui n’a de valeur que lorsqu’il est partagé avec ceux qui nous sont chers.</p>
+<p class="end rv" style="--i:13">Votre présence sera notre plus beau cadeau</p>
+<a class="map rv" style="--i:14" href="https://www.google.com/maps/place/Salle+de+diner+Le+Chic+d'orient/@36.7550569,3.2239154,17z/data=!3m1!4b1!4m6!3m5!1s0x128e4f0536efc719:0x6839cae0a5952991!8m2!3d36.7550569!4d3.2239154!16s%2Fg%2F11fsw51gzw?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Voir le lieu sur la carte</a>
+</main>
+<script>
+document.getElementById('intro').addEventListener('click',function(){document.body.classList.add('open');window.scrollTo(0,0);});
+</script>
+</body>
+</html>
